@@ -13,7 +13,7 @@
     پیوند سر:
         رابطه = "icon"
         نوع = "image/svg+xml"
-        نشانی = "/favicon.svg"
+        نشانی = "/mdworld/favicon.svg"
     پایان
     جعبه:
         قلم = "Vazirmatn"، "ساده"

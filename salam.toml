@@ -11,6 +11,7 @@ web = "static"
 
 [web]
 router = "history"
+base = "/mdworld"
 
 [app]
 id = "app.mdworld"

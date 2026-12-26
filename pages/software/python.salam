@@ -478,7 +478,7 @@ plt.savefig("rmsd.png", dpi=300)
                 پیچش = درست
                 شکاف = 12
                 پیوند:
-                    نشانی = "/software/mdanalysis"
+                    نشانی = "/mdworld/software/mdanalysis"
                     محتوا = "→ دورهٔ MDAnalysis"
                     پس‌زمینه = "#ffffff"
                     رنگ = "#2D4258"
@@ -491,7 +491,7 @@ plt.savefig("rmsd.png", dpi=300)
                     اشاره پس‌زمینه = "#F3EFE5"
                 پایان
                 پیوند:
-                    نشانی = "/software/mdanalysis"
+                    نشانی = "/mdworld/software/mdanalysis"
                     فضا = 0، 0، 0، "خودکار"
                     محتوا = "بعدی: MDAnalysis برای تحلیل مسیر ←"
                     پس‌زمینه = "#9C4030"
@@ -512,6 +512,6 @@ plt.savefig("rmsd.png", dpi=300)
         عنوان = "پایه‌های پایتون را کنار هم بگذارید"
         توضیح = "در دورهٔ MDAnalysis همان مفاهیم را برای تحلیل واقعی مسیرهای دینامیک مولکولی به کار می‌برید."
         دکمه = "مشاهدهٔ دورهٔ MDAnalysis"
-        مسیر = "/software/mdanalysis"
+        مسیر = "/mdworld/software/mdanalysis"
     پایان
 پایان

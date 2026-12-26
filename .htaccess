@@ -2,9 +2,9 @@
 # is not a file or a folder gets the app, so /users/3 loads it.
 <IfModule mod_rewrite.c>
     RewriteEngine On
-    RewriteBase /
+    RewriteBase /mdworld/
     RewriteRule ^404\.html$ - [L]
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteRule . /404.html [L]
+    RewriteRule . /mdworld/404.html [L]
 </IfModule>

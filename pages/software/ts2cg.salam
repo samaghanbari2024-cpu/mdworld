@@ -473,7 +473,7 @@ TS2CG PCG -dts point -str input.str -Bondlength 0.2 -LLIB Martini3.LIB -defout o
                 پیچش = درست
                 شکاف = 12
                 پیوند:
-                    نشانی = "/software/python"
+                    نشانی = "/mdworld/software/python"
                     محتوا = "→ دورهٔ Python برای پژوهش"
                     پس‌زمینه = "#ffffff"
                     رنگ = "#2D4258"
@@ -486,7 +486,7 @@ TS2CG PCG -dts point -str input.str -Bondlength 0.2 -LLIB Martini3.LIB -defout o
                     اشاره پس‌زمینه = "#F3EFE5"
                 پایان
                 پیوند:
-                    نشانی = "/software/gromacs"
+                    نشانی = "/mdworld/software/gromacs"
                     فضا = 0، 0، 0، "خودکار"
                     محتوا = "بعدی: شبیه‌سازی مدل با GROMACS ←"
                     پس‌زمینه = "#1F5E63"
@@ -507,6 +507,6 @@ TS2CG PCG -dts point -str input.str -Bondlength 0.2 -LLIB Martini3.LIB -defout o
         عنوان = "غشای ساخته‌شده را شبیه‌سازی کنید"
         توضیح = "مدل خروجی TS2CG برای GROMACS آماده است؛ در دورهٔ GROMACS اجرای کمینه‌سازی، تعادل و تولید را کامل یاد می‌گیرید."
         دکمه = "مشاهدهٔ دورهٔ GROMACS"
-        مسیر = "/software/gromacs"
+        مسیر = "/mdworld/software/gromacs"
     پایان
 پایان

@@ -481,7 +481,7 @@ namd3 +p4 production.namd > production.log
                 پیچش = درست
                 شکاف = 12
                 پیوند:
-                    نشانی = "/software/gromacs"
+                    نشانی = "/mdworld/software/gromacs"
                     محتوا = "→ دورهٔ GROMACS"
                     پس‌زمینه = "#ffffff"
                     رنگ = "#2D4258"
@@ -494,7 +494,7 @@ namd3 +p4 production.namd > production.log
                     اشاره پس‌زمینه = "#F3EFE5"
                 پایان
                 پیوند:
-                    نشانی = "/software/vmd"
+                    نشانی = "/mdworld/software/vmd"
                     فضا = 0، 0، 0، "خودکار"
                     محتوا = "بعدی: VMD، دیدن نتیجهٔ شبیه‌سازی ←"
                     پس‌زمینه = "#2F5D86"
@@ -515,6 +515,6 @@ namd3 +p4 production.namd > production.log
         عنوان = "می‌خواهید NAMD را در کنار سایر ابزارها ببینید؟"
         توضیح = "فهرست دوره‌ها را مرور کنید و بر اساس نیاز پژوهشی‌تان ابزار بعدی را انتخاب کنید."
         دکمه = "مشاهدهٔ همهٔ دوره‌ها"
-        مسیر = "/software"
+        مسیر = "/mdworld/software"
     پایان
 پایان

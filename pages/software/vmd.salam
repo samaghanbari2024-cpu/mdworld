@@ -477,7 +477,7 @@ puts "distance = [measure bond [list $i $j]]"
                 پیچش = درست
                 شکاف = 12
                 پیوند:
-                    نشانی = "/software/gromacs"
+                    نشانی = "/mdworld/software/gromacs"
                     محتوا = "→ دورهٔ GROMACS"
                     پس‌زمینه = "#ffffff"
                     رنگ = "#2D4258"
@@ -490,7 +490,7 @@ puts "distance = [measure bond [list $i $j]]"
                     اشاره پس‌زمینه = "#F3EFE5"
                 پایان
                 پیوند:
-                    نشانی = "/software/mdanalysis"
+                    نشانی = "/mdworld/software/mdanalysis"
                     فضا = 0، 0، 0، "خودکار"
                     محتوا = "بعدی: تحلیل کمی با MDAnalysis ←"
                     پس‌زمینه = "#9B7524"
@@ -511,6 +511,6 @@ puts "distance = [measure bond [list $i $j]]"
         عنوان = "دیدن کافی نیست؛ نوبت اندازه‌گیری است"
         توضیح = "در دورهٔ MDAnalysis یاد می‌گیرید همان مسیرهایی را که در VMD دیده‌اید، به عدد و نمودار تبدیل کنید."
         دکمه = "شروع دورهٔ MDAnalysis"
-        مسیر = "/software/mdanalysis"
+        مسیر = "/mdworld/software/mdanalysis"
     پایان
 پایان
