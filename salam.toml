@@ -1,0 +1,24 @@
+[package]
+name = "mdworld"
+version = "0.1.0"
+description = "دنیای شبیه‌سازی دینامیک مولکولی؛ مرجع آموزشی فارسی برای دانشجویان و پژوهشگران"
+salam = ">=0.7.7"
+
+[project]
+type = "dsl"
+platforms = ["web"]
+web = "static"
+
+[web]
+router = "history"
+
+[app]
+id = "app.mdworld"
+name = "mdworld"
+version = "0.1.0"
+description = "دنیای شبیه‌سازی دینامیک مولکولی؛ مرجع آموزشی فارسی برای دانشجویان و پژوهشگران"
+
+[design]
+design = "shadcn"
+
+[dependencies]
